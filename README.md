@@ -6,4 +6,4 @@ study_nootbooks
 | 0001 | [两数之和](0001_two_sum/solution.py) | 简单 | 双重循环 | 时间 O(n²) 空间 O(1) |
 | 0009 | [回文数](0009_palindromenumber.py) |简单 | 双指针 | 时间O(log x) 空间O(log x) |
 | 0013 | [罗马数字转整数](0013_roman-to-integer.py) | 简单 | 贪心 + 哈希表 | 时间O(len(s)) 空间O(1) |
-| 0014 | [最长公共前缀](0014_longset-common-prefix) | 简单 | 纵向扫描 | 时间O(n*m) 空间O(n) |
+| 0014 | [最长公共前缀](0014_longset-common-prefix.py) | 简单 | 纵向扫描 | 时间O(n*m) 空间O(n) |
