@@ -8,4 +8,4 @@ study_nootbooks
 | 0013 | [罗马数字转整数](0013_roman-to-integer/solution.py) | 简单 | 贪心 + 哈希表 | 时间O(len(s)) 空间O(1) |
 | 0014 | [最长公共前缀](0014_longest-common-prefix/solution.py) | 简单 | 纵向扫描 | 时间O(n*m) 空间O(n) |
 | 0020 | [有效的括号](0020_valid-parentheses/solution.py) | 简单 | 栈 | 时间O(n) 空间O(n) |
-| 0021 | [合并两个有序链表](0021_merge-two-sorted-lists/solution.py) | 简单 | 双指针归并 | 时间O() 空间O() |
+| 0021 | [合并两个有序链表](0021_merge-two-sorted-lists/solution.py) | 简单 | 双指针归并 | 时间O(n+m) 空间O(1) |
